@@ -33,6 +33,7 @@
     "lint": "eslint . --cache",
     "postpack": "rimraf oclif.manifest.json",
     "prepack": "yarn compile && oclif manifest",
+    "prepare": "tsc --build tsconfig.json",
     "test": "yarn test:format && yarn test:licenses && yarn test:unit",
     "test:format": "yarn lint && yarn format:prettier --check",
     "test:licenses": "yarn license-check --summary --unknown --failOn 'UNLICENSED;UNKNOWN'",
@@ -40,7 +41,7 @@
     "test:unit": "NODE_NO_WARNINGS=1 yarn node --experimental-vm-modules $(yarn bin jest) ./src"
   },
   "files": [
-    "dist/**/*.{js,d.ts}",
+    "dist",
     "oclif.manifest.json"
   ],
   "dependencies": {
