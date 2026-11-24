@@ -46,7 +46,7 @@
   ],
   "dependencies": {
     "@mittwald/api-client": "^4.400.0",
-    "@mittwald/cli": "portal:../cli/.claude/worktrees/feat-plugin-support",
+    "@mittwald/cli": "github:mittwald/cli#feat/plugin-support",
     "@mittwald/container-deploy": "^2.0.2",
     "@oclif/core": "^5.1.12",
     "react": "^19.1.1"

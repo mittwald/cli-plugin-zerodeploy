@@ -1789,11 +1789,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mittwald/cli@portal:../cli/.claude/worktrees/feat-plugin-support::locator=%40mittwald%2Fplugin-zerodeploy%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@mittwald/cli@portal:../cli/.claude/worktrees/feat-plugin-support::locator=%40mittwald%2Fplugin-zerodeploy%40workspace%3A."
+"@mittwald/cli@github:mittwald/cli#feat/plugin-support":
+  version: 0.0.0-development
+  resolution: "@mittwald/cli@https://github.com/mittwald/cli.git#commit=52f5d6e8c6b0d4311a4a2d8f7570200c7390f59f"
   dependencies:
     "@mittwald/api-client": ^4.400.0
+    "@mittwald/container-deploy": ^2.0.1
     "@mittwald/react-use-promise": ^2.6.0
     "@oclif/core": ^5.1.11
     "@oclif/plugin-autocomplete": ^4.0.6
@@ -1825,10 +1826,11 @@ __metadata:
     uuid: ^14.0.0
   bin:
     mw: bin/run.js
+  checksum: 0c5606bb351511b10acc2d78fe305493cf4ab1db1264fc7bb2d579f4ba40dee44acd0183b10a598b3bbd666200717af7a8ddedd0672f23c711046266006ebaa6
   languageName: node
-  linkType: soft
+  linkType: hard
 
-"@mittwald/container-deploy@npm:^2.0.2":
+"@mittwald/container-deploy@npm:^2.0.1, @mittwald/container-deploy@npm:^2.0.2":
   version: 2.0.2
   resolution: "@mittwald/container-deploy@npm:2.0.2"
   peerDependencies:
@@ -1847,7 +1849,7 @@ __metadata:
     "@eslint/js": ^10.0.1
     "@jest/globals": ^30.5.1
     "@mittwald/api-client": ^4.400.0
-    "@mittwald/cli": "portal:../cli/.claude/worktrees/feat-plugin-support"
+    "@mittwald/cli": "github:mittwald/cli#feat/plugin-support"
     "@mittwald/container-deploy": ^2.0.2
     "@oclif/core": ^5.1.12
     "@oclif/plugin-help": ^7.0.6
