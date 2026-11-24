@@ -9,7 +9,9 @@ $ cd my-app
 $ mw zerodeploy run
 ```
 
-The plugin was previously part of the CLI itself as `mw experimental deploy`.
+The same functionality is still available in the CLI itself as
+`mw experimental deploy`, which will be removed in a future release of the CLI
+in favour of this plugin.
 
 > [!NOTE]
 >
