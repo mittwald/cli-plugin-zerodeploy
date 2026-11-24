@@ -2,11 +2,6 @@
   "name": "@mittwald/plugin-zerodeploy",
   "version": "0.0.0-development",
   "description": "mittwald CLI plugin to build the application in the current directory and deploy it as a container",
-  "keywords": [
-    "oclif-plugin",
-    "mittwald",
-    "mstudio"
-  ],
   "license": "MIT",
   "repository": {
     "url": "https://github.com/mittwald/cli-plugin-zerodeploy"
@@ -43,6 +38,11 @@
   "files": [
     "dist",
     "oclif.manifest.json"
+  ],
+  "keywords": [
+    "oclif-plugin",
+    "mittwald",
+    "mstudio"
   ],
   "dependencies": {
     "@mittwald/api-client": "^4.400.0",

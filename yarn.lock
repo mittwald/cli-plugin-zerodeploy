@@ -1791,7 +1791,7 @@ __metadata:
 
 "@mittwald/cli@github:mittwald/cli#feat/plugin-support":
   version: 0.0.0-development
-  resolution: "@mittwald/cli@https://github.com/mittwald/cli.git#commit=52f5d6e8c6b0d4311a4a2d8f7570200c7390f59f"
+  resolution: "@mittwald/cli@https://github.com/mittwald/cli.git#commit=532ce180b2160ff54651f8f782f052721ee434de"
   dependencies:
     "@mittwald/api-client": ^4.400.0
     "@mittwald/container-deploy": ^2.0.1
@@ -1826,7 +1826,7 @@ __metadata:
     uuid: ^14.0.0
   bin:
     mw: bin/run.js
-  checksum: 0c5606bb351511b10acc2d78fe305493cf4ab1db1264fc7bb2d579f4ba40dee44acd0183b10a598b3bbd666200717af7a8ddedd0672f23c711046266006ebaa6
+  checksum: 04ccc5cfe532d8604eb5f03972d9402bf1771846b2a1e30d46952798d9f3e1a483660b6e8228c7c33eb0f6770a6085a2c7cd69fc16097c99a7557422c42efbe0
   languageName: node
   linkType: hard
 
