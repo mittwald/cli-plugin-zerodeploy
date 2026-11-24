@@ -27,8 +27,9 @@ locally installed [Docker](https://docs.docker.com/get-docker/) and
 $ mw plugins install zerodeploy
 ```
 
-To update or remove the plugin, use `mw plugins update` and
-`mw plugins uninstall zerodeploy`.
+`mw update` updates the plugin along with the CLI. If you installed the CLI with
+Homebrew, `brew upgrade mw` does not update the plugin; use `mw plugins update`
+instead. To remove the plugin, use `mw plugins uninstall zerodeploy`.
 
 ## Usage
 
