@@ -1,0 +1,95 @@
+{
+  "name": "@mittwald/plugin-zerodeploy",
+  "version": "0.0.0-development",
+  "description": "mittwald CLI plugin to build the application in the current directory and deploy it as a container",
+  "keywords": [
+    "oclif-plugin",
+    "mittwald",
+    "mstudio"
+  ],
+  "license": "MIT",
+  "repository": {
+    "url": "https://github.com/mittwald/cli-plugin-zerodeploy"
+  },
+  "author": {
+    "name": "Mittwald CM Service GmbH & Co. KG",
+    "email": "opensource@mittwald.de"
+  },
+  "homepage": "https://developer.mittwald.de",
+  "bugs": {
+    "url": "https://github.com/mittwald/cli-plugin-zerodeploy/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "clean": "(rimraf --glob dist tsconfig.*.tsbuildinfo oclif.manifest.json) | true",
+    "compile": "tsc --build tsconfig.json",
+    "format": "yarn format:prettier --write",
+    "format:prettier": "prettier $@ '**/*.{ts,tsx,yaml,yml,json,md,mdx}'",
+    "generate:readme": "oclif readme < /dev/null && sed -i -e '/See code: .src/d' README.md",
+    "license-check": "yarn pnpify license-checker-rseidelsohn ",
+    "lint": "eslint . --cache",
+    "postpack": "rimraf oclif.manifest.json",
+    "prepack": "yarn compile && oclif manifest",
+    "test": "yarn test:format && yarn test:licenses && yarn test:unit",
+    "test:format": "yarn lint && yarn format:prettier --check",
+    "test:licenses": "yarn license-check --summary --unknown --failOn 'UNLICENSED;UNKNOWN'",
+    "test:readme": "yarn generate:readme && git diff --exit-code README.md",
+    "test:unit": "NODE_NO_WARNINGS=1 yarn node --experimental-vm-modules $(yarn bin jest) ./src"
+  },
+  "files": [
+    "dist/**/*.{js,d.ts}",
+    "oclif.manifest.json"
+  ],
+  "dependencies": {
+    "@mittwald/api-client": "^4.400.0",
+    "@mittwald/cli": "portal:../cli/.claude/worktrees/feat-plugin-support",
+    "@mittwald/container-deploy": "^2.0.2",
+    "@oclif/core": "^5.1.12",
+    "react": "^19.1.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@jest/globals": "^30.5.1",
+    "@oclif/plugin-help": "^7.0.6",
+    "@types/node": "^26.0.0",
+    "@types/react": "^19",
+    "@typescript-eslint/eslint-plugin": "^8.58.0",
+    "@typescript-eslint/parser": "^8.58.0",
+    "@yarnpkg/pnpify": "^4.0.0-rc.48",
+    "eslint": "^10.2.0",
+    "eslint-config-prettier": "^10.1.5",
+    "eslint-plugin-json": "^5.0.0",
+    "eslint-plugin-prettier": "^5.5.1",
+    "globals": "^17.0.0",
+    "jest": "^30.5.1",
+    "license-checker-rseidelsohn": "^5.0.1",
+    "oclif": "^6.0.15",
+    "prettier": "~3.10.1",
+    "prettier-plugin-jsdoc": "^1.3.2",
+    "prettier-plugin-package": "^2.0.0",
+    "prettier-plugin-sort-json": "^4.1.1",
+    "rimraf": "^6.1.3",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.7.1",
+    "typescript": "^6.0.2"
+  },
+  "oclif": {
+    "bin": "mw",
+    "dirname": "mw",
+    "commands": "./dist/commands",
+    "topicSeparator": " ",
+    "topics": {
+      "zerodeploy": {
+        "description": "Build applications from source and deploy them as containers, without any configuration"
+      }
+    },
+    "devPlugins": [
+      "@oclif/plugin-help"
+    ]
+  },
+  "packageManager": "yarn@3.6.1"
+}

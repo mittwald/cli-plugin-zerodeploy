@@ -1,0 +1,59 @@
+name: Create release
+
+on:
+  push:
+    tags:
+      - v*
+
+# Each job declares the permissions it needs. Several jobs run `yarn` with
+# install scripts enabled, so none of them should hold write or OIDC
+# permissions they don't use.
+permissions: {}
+
+jobs:
+  release-npm:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      # npm trusted publishing (and provenance) authenticates with an OIDC
+      # token from this workflow.
+      id-token: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Setup Node
+        uses: actions/setup-node@v7.1.0
+        with:
+          node-version: "24"
+          registry-url: https://registry.npmjs.org
+
+      - name: Install dependencies
+        run: yarn
+
+      - name: Set version in package json
+        run:
+          npm version ${GITHUB_REF#refs/tags/} --no-git-tag-version
+          --no-workspaces-update
+
+      # "prepack" compiles the plugin and generates oclif.manifest.json.
+      - name: Publish
+        run: |
+          npm publish --access=public --tag=latest
+
+  release-github:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    needs:
+      - release-npm
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+
+      - name: Create release
+        run:
+          gh release create ${GITHUB_REF#refs/tags/} --title
+          ${GITHUB_REF#refs/tags/} --generate-notes --verify-tag
+        env:
+          GH_TOKEN: ${{ github.token }}

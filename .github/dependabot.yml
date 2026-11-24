@@ -1,0 +1,59 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    open-pull-requests-limit: 10
+    schedule:
+      interval: "daily"
+    # Only propose versions that have been public for a while. Compromised
+    # releases (stolen maintainer tokens, npm worms) usually ship as patch
+    # versions and get yanked within hours or days.
+    # Security updates are not affected by the cooldown.
+    cooldown:
+      default-days: 7
+      exclude:
+        # Our own packages, released almost daily; new plugin features often
+        # depend on the latest version.
+        - "@mittwald/api-client"
+        - "@mittwald/cli"
+        - "@mittwald/container-deploy"
+    groups:
+      mittwald:
+        patterns:
+          - "@mittwald/*"
+      oclif:
+        patterns:
+          - "@oclif/*"
+          - "oclif"
+      jest:
+        patterns:
+          - "jest"
+          - "ts-jest"
+          - "@jest/*"
+      eslint:
+        patterns:
+          - "eslint"
+          - "@eslint/*"
+          - "@typescript-eslint/*"
+    ignore:
+      # typescript 7 is the native (Go) port: the package ships only the tsgo
+      # binary and no longer exposes the JS compiler API. typescript-eslint
+      # (peer: <6.1.0) and ts-jest (peer: <7) both read that API and crash on
+      # it, so lint and unit tests break. Drop this once both support v7.
+      - dependency-name: "typescript"
+        versions: ["7.x"]
+
+  # semantic-release, which schedule-release.yml installs at run time.
+  - package-ecosystem: "npm"
+    directory: "/.github/tools/semantic-release"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 7

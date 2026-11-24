@@ -1,0 +1,77 @@
+name: Compilation & Unit Tests
+on:
+  push:
+    branches:
+      - master
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: Compile TypeScript
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: "22"
+      - run: yarn
+      - run: yarn compile
+
+  # Users install this plugin with "mw plugins install", which uses npm. npm must
+  # be able to resolve this package to an installable set of dependencies.
+  npm-resolvable:
+    strategy:
+      matrix:
+        node_version: [22, 24]
+    runs-on: ubuntu-latest
+    name: Test if dependencies are resolvable without errors
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: ${{ matrix.node_version }}
+      - run: npm install
+
+  licenses:
+    runs-on: ubuntu-latest
+    name: Check license compatibility
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: 22
+      - run: yarn
+      - run: yarn test:licenses
+
+  lint:
+    runs-on: ubuntu-latest
+    name: Run linters
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: 22
+      - run: yarn
+      - run: yarn test:format
+
+  tests:
+    runs-on: ubuntu-latest
+    name: Run unit tests
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: 22
+      - run: yarn
+      - run: yarn test:unit
+
+  readme:
+    name: Assert README.md is up-to-date
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-node@v7.1.0
+        with:
+          node-version: 22
+      - run: yarn
+      - run: yarn compile
+      - run: yarn test:readme
