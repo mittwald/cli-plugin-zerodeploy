@@ -1853,7 +1853,7 @@ __metadata:
     "@mittwald/container-deploy": ^2.0.2
     "@oclif/core": ^5.1.12
     "@oclif/plugin-help": ^7.0.6
-    "@types/node": ^26.0.0
+    "@types/node": ^26.6.10
     "@types/react": ^19
     "@typescript-eslint/eslint-plugin": ^8.58.0
     "@typescript-eslint/parser": ^8.58.0
@@ -2875,7 +2875,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:*, @types/node@npm:^26.0.0":
+"@types/node@npm:*":
   version: 26.6.6
   resolution: "@types/node@npm:26.6.6"
   dependencies:
@@ -2899,6 +2899,15 @@ __metadata:
   dependencies:
     undici-types: ~6.21.0
   checksum: c9258c97d580c980fe229b8a3598f68c896dd71a9b7cbabe55027842de06a7ecc16101f3f1c22ac35cc01c7636db0c05532e8c1299968ab0d2d2648dab5849e1
+  languageName: node
+  linkType: hard
+
+"@types/node@npm:^26.6.10":
+  version: 26.6.10
+  resolution: "@types/node@npm:26.6.10"
+  dependencies:
+    undici-types: ~8.9.0
+  checksum: 037ebb110c9a024a18fcc8e93b1d204091841772804764f5171f330c8831f47f452beeaca2a3f1265dcfc3a02fa48a8f46be2843ae185cf8d6f445f73ff93034
   languageName: node
   linkType: hard
 
