@@ -4,7 +4,7 @@
   "description": "mittwald CLI plugin to build the application in the current directory and deploy it as a container",
   "license": "MIT",
   "repository": {
-    "url": "https://github.com/mittwald/cli-plugin-zerodeploy"
+    "url": "git+https://github.com/mittwald/cli-plugin-zerodeploy.git"
   },
   "author": {
     "name": "Mittwald CM Service GmbH & Co. KG",
