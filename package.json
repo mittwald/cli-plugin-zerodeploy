@@ -1,5 +1,5 @@
 {
-  "name": "@mittwald/plugin-zerodeploy",
+  "name": "@mittwald/cli-plugin-zerodeploy",
   "version": "0.0.0-development",
   "description": "mittwald CLI plugin to build the application in the current directory and deploy it as a container",
   "license": "MIT",
