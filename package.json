@@ -45,7 +45,7 @@
     "mstudio"
   ],
   "dependencies": {
-    "@mittwald/api-client": "^4.400.0",
+    "@mittwald/api-client": "^4.542.0",
     "@mittwald/cli": "^1.31.0",
     "@mittwald/container-deploy": "^2.0.2",
     "@oclif/core": "^5.1.12",
