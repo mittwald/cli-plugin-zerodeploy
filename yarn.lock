@@ -2093,9 +2093,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mittwald/api-client-commons@npm:^4.551.0":
-  version: 4.551.0
-  resolution: "@mittwald/api-client-commons@npm:4.551.0"
+"@mittwald/api-client-commons@npm:^4.566.0":
+  version: 4.566.0
+  resolution: "@mittwald/api-client-commons@npm:4.566.0"
   dependencies:
     axios: ^1.20.0
     type-fest: ^4.30.0
@@ -2106,22 +2106,22 @@ __metadata:
       optional: true
     "@mittwald/react-use-promise":
       optional: true
-  checksum: cd75f3b713a844508b7c97832a8ab2138e3357c0149bf4e08c17d2218c1d887f6ccb7d074af9e1e837efdd097ac9798c867a014251d633a2a179235b072ff370
+  checksum: 2a072156bdd4e301a56f9ade5bbf96caf592a61d4ba952935a10fa49fa0400ad0d5ccaad0afbbcdf1f53f7c821d2fffb5694ea43b38345e6150c575bc06e9321
   languageName: node
   linkType: hard
 
 "@mittwald/api-client@npm:^4.400.0":
-  version: 4.551.0
-  resolution: "@mittwald/api-client@npm:4.551.0"
+  version: 4.566.0
+  resolution: "@mittwald/api-client@npm:4.566.0"
   dependencies:
-    "@mittwald/api-client-commons": ^4.551.0
+    "@mittwald/api-client-commons": ^4.566.0
     browser-or-node: ^3.0.0
   peerDependencies:
     "@mittwald/react-use-promise": ^2.6.0 || ^3.0.0 || ^4.0.0
   peerDependenciesMeta:
     "@mittwald/react-use-promise":
       optional: true
-  checksum: 4ad5fab4afe4a07238f3b1237f510bfe2084eb50b0e42647632d2f40cc1573d10abae323a46b1997ac611d69c15d470e47a1710ee28cee7fecafedc8349f9250
+  checksum: b3757908f9dd3e198579bceb02bfa8177c088056dc8781908adc7859b4635556bd6b5aa8c97e814008b66c1b8b1088327ba5d3ebad9bc6907e138d8ad2ad658a
   languageName: node
   linkType: hard
 
@@ -2133,7 +2133,7 @@ __metadata:
     "@jest/globals": ^30.5.1
     "@mittwald/api-client": ^4.400.0
     "@mittwald/cli": ^1.31.0
-    "@mittwald/container-deploy": ^2.0.2
+    "@mittwald/container-deploy": ^3.0.0
     "@oclif/core": ^5.1.12
     "@oclif/plugin-help": ^7.0.6
     "@types/node": ^26.0.0
@@ -2163,8 +2163,8 @@ __metadata:
   linkType: soft
 
 "@mittwald/cli@npm:^1.31.0":
-  version: 1.31.2
-  resolution: "@mittwald/cli@npm:1.31.2"
+  version: 1.31.3
+  resolution: "@mittwald/cli@npm:1.31.3"
   dependencies:
     "@mittwald/api-client": ^4.400.0
     "@mittwald/container-deploy": ^2.0.1
@@ -2199,11 +2199,11 @@ __metadata:
     uuid: ^14.0.0
   bin:
     mw: bin/run.js
-  checksum: 72fa7d1da0cac2872333a5fa1fc40d3e7a50489a5c6a3589de0124f143508670880eecbc33985a5b8377e526b6c41606a50c5b6ddc68905ae9101b10f97f04f9
+  checksum: 12b8b8e1ccc503f35ce83a14c9ab34abf2ba0f677f89a082f2d69c2b7f5e0fa4bacd4babf1b1aaccf76989df8509e9fbe4c132e9db684ad815ad385e72ef9d89
   languageName: node
   linkType: hard
 
-"@mittwald/container-deploy@npm:^2.0.1, @mittwald/container-deploy@npm:^2.0.2":
+"@mittwald/container-deploy@npm:^2.0.1":
   version: 2.1.0
   resolution: "@mittwald/container-deploy@npm:2.1.0"
   peerDependencies:
@@ -2212,6 +2212,18 @@ __metadata:
     "@mittwald/api-client":
       optional: false
   checksum: dad54ea978e3e25a8dad9fda3fd164ee25c4e7433c91ede362e33fe2305e4a8892d87c2f1137077e1e9ee1ed6306df7a2def47dfd3911be8d8291059de501cd3
+  languageName: node
+  linkType: hard
+
+"@mittwald/container-deploy@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "@mittwald/container-deploy@npm:3.0.0"
+  peerDependencies:
+    "@mittwald/api-client": ^4.331.0
+  peerDependenciesMeta:
+    "@mittwald/api-client":
+      optional: false
+  checksum: f09906e9e5a11a1abf9efafd7b6673d8bea9380e913d7da245f6e399126f45237f22bf193688749e549406addcfedad02746770290fd1036298913b4532f1224
   languageName: node
   linkType: hard
 
