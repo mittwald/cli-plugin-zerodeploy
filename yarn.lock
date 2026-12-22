@@ -2100,9 +2100,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mittwald/api-client-commons@npm:^4.566.0":
-  version: 4.566.0
-  resolution: "@mittwald/api-client-commons@npm:4.566.0"
+"@mittwald/api-client-commons@npm:^4.567.0":
+  version: 4.567.0
+  resolution: "@mittwald/api-client-commons@npm:4.567.0"
   dependencies:
     axios: ^1.20.0
     type-fest: ^4.30.0
@@ -2113,22 +2113,22 @@ __metadata:
       optional: true
     "@mittwald/react-use-promise":
       optional: true
-  checksum: 2a072156bdd4e301a56f9ade5bbf96caf592a61d4ba952935a10fa49fa0400ad0d5ccaad0afbbcdf1f53f7c821d2fffb5694ea43b38345e6150c575bc06e9321
+  checksum: f0cb2f3c0d5aceb3c1f74c0668f8ee6661548b25db5cc36cb4e2d6e17aae6d638014d9c002cc6fa651e8a4cbc7a16e74155e7807a6094312670d2d1c475fe8b4
   languageName: node
   linkType: hard
 
 "@mittwald/api-client@npm:^4.400.0":
-  version: 4.566.0
-  resolution: "@mittwald/api-client@npm:4.566.0"
+  version: 4.567.0
+  resolution: "@mittwald/api-client@npm:4.567.0"
   dependencies:
-    "@mittwald/api-client-commons": ^4.566.0
+    "@mittwald/api-client-commons": ^4.567.0
     browser-or-node: ^3.0.0
   peerDependencies:
     "@mittwald/react-use-promise": ^2.6.0 || ^3.0.0 || ^4.0.0
   peerDependenciesMeta:
     "@mittwald/react-use-promise":
       optional: true
-  checksum: b3757908f9dd3e198579bceb02bfa8177c088056dc8781908adc7859b4635556bd6b5aa8c97e814008b66c1b8b1088327ba5d3ebad9bc6907e138d8ad2ad658a
+  checksum: 8c3353da9f06b7eca68b8ec3edf81b10451facdc9eaf190b5998f6177cf7101c2f01e430c0d79554229402f8b26857c624b013a012c2dee8b3346255edbb2fd8
   languageName: node
   linkType: hard
 
@@ -2170,11 +2170,11 @@ __metadata:
   linkType: soft
 
 "@mittwald/cli@npm:^1.31.0":
-  version: 1.31.3
-  resolution: "@mittwald/cli@npm:1.31.3"
+  version: 1.32.0
+  resolution: "@mittwald/cli@npm:1.32.0"
   dependencies:
     "@mittwald/api-client": ^4.400.0
-    "@mittwald/container-deploy": ^2.0.1
+    "@mittwald/container-deploy": ^3.0.0
     "@mittwald/react-use-promise": ^2.6.0
     "@oclif/core": ^5.1.11
     "@oclif/plugin-autocomplete": ^4.0.6
@@ -2182,7 +2182,6 @@ __metadata:
     "@oclif/plugin-plugins": ^7.0.18
     "@oclif/plugin-update": ^5.0.10
     "@oclif/plugin-warn-if-update-available": ^4.0.5
-    axios-retry: ^4.0.0
     chalk: ^6.0.0
     date-fns: ^4.0.0
     docker-names: ^1.2.1
@@ -2190,6 +2189,7 @@ __metadata:
     ink: ^8.0.0
     ink-link: ^5.0.0
     ink-text-input: ^6.0.0
+    is-retry-allowed: ^3.0.0
     js-yaml: ^5.2.0
     marked: ^17.0.6
     marked-terminal: ^8.0.0
@@ -2197,6 +2197,7 @@ __metadata:
     parse-duration: ^2.0.1
     pretty-bytes: ^7.0.0
     react: ^19.1.1
+    retry-axios: ^4.0.4
     semver: ^7.5.4
     semver-parser: ^4.1.6
     shell-escape: ^0.2.0
@@ -2206,19 +2207,7 @@ __metadata:
     uuid: ^14.0.0
   bin:
     mw: bin/run.js
-  checksum: 12b8b8e1ccc503f35ce83a14c9ab34abf2ba0f677f89a082f2d69c2b7f5e0fa4bacd4babf1b1aaccf76989df8509e9fbe4c132e9db684ad815ad385e72ef9d89
-  languageName: node
-  linkType: hard
-
-"@mittwald/container-deploy@npm:^2.0.1":
-  version: 2.1.0
-  resolution: "@mittwald/container-deploy@npm:2.1.0"
-  peerDependencies:
-    "@mittwald/api-client": ^4.331.0
-  peerDependenciesMeta:
-    "@mittwald/api-client":
-      optional: false
-  checksum: dad54ea978e3e25a8dad9fda3fd164ee25c4e7433c91ede362e33fe2305e4a8892d87c2f1137077e1e9ee1ed6306df7a2def47dfd3911be8d8291059de501cd3
+  checksum: 37913340f3d79cdfcc9357e9d31f5a3a21290a570eb7e693755c4c17b41709715459e797fc887694ad1aee6e248327df8e965d89cf924a207e4c6704e5dae3c8
   languageName: node
   linkType: hard
 
@@ -4068,17 +4057,6 @@ __metadata:
   version: 3.0.0
   resolution: "await-to-js@npm:3.0.0"
   checksum: b6e9dcf9f0990312d2ae28fcfa0a2c2d1ba48baaa161591fba61d3accf97072ce8a7187ee4e889f3148e1707a7ed1d174b9dd04ce4f79f02d7f8c9e017e90f8e
-  languageName: node
-  linkType: hard
-
-"axios-retry@npm:^4.0.0":
-  version: 4.5.0
-  resolution: "axios-retry@npm:4.5.0"
-  dependencies:
-    is-retry-allowed: ^2.2.0
-  peerDependencies:
-    axios: 0.x || 1.x
-  checksum: ec831e566ed3a55d3c3c927c1d42c52f2c2f1a8ea99ff8521d3675c6313f8c77f704c7186299fda08b7dc0f771a2c5471e72d279789d5aade65ec3755ab3a1ff
   languageName: node
   linkType: hard
 
@@ -6611,10 +6589,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"is-retry-allowed@npm:^2.2.0":
-  version: 2.2.0
-  resolution: "is-retry-allowed@npm:2.2.0"
-  checksum: 3d1103a9290b5d03626756a41054844633eac78bc5d3e3a95b13afeae94fa3cfbcf7f0b5520d83f75f48a25ce7b142fdbac4217dc4b0630f3ea55e866ec3a029
+"is-retry-allowed@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "is-retry-allowed@npm:3.0.0"
+  checksum: 12d17b44410484c6b0292ca38127b2ad026b65d1c1ead40f055effb2498c1a65b28ac5bc8f0383d0d091f84c1f791c3e09da32219fc3a745c3b1bab106db6cfb
   languageName: node
   linkType: hard
 
@@ -9559,6 +9537,15 @@ __metadata:
     onetime: ^7.0.0
     signal-exit: ^4.1.0
   checksum: 838dd54e458d89cfbc1a923b343c1b0f170a04100b4ce1733e97531842d7b440463967e521216e8ab6c6f8e89df877acc7b7f4c18ec76e99fb9bf5a60d358d2c
+  languageName: node
+  linkType: hard
+
+"retry-axios@npm:^4.0.4":
+  version: 4.0.4
+  resolution: "retry-axios@npm:4.0.4"
+  peerDependencies:
+    axios: "*"
+  checksum: af944461abad5926932291f72b5e12b800eda24190fd8883376cd2009fae41ca89746746dec86bbecf0cd64bc8317f1c38e9a7cf9cc751593516143a38223acb
   languageName: node
   linkType: hard
 
